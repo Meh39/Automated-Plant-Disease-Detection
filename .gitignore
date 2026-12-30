@@ -1,0 +1,25 @@
+﻿# Dataset and archives
+archive/
+archive2/
+*.zip
+
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Training intermediates
+artifacts/checkpoints/
+artifacts/gradcam/
+
+# Keep only the final trained model and class mapping
+artifacts/*
+!artifacts/models/
+!artifacts/class_to_idx.json
+
+artifacts/models/*
+!artifacts/models/resnet50_finetuned_best.pt
+
+# Local environment files
+.env
